@@ -101,17 +101,13 @@ app/src/main/
 
 - 语言：Java
 - 无第三方依赖，纯 Android 系统 API
-- APK 体积约 **21 KB**
+- APK 体积约 **16.5 KB**
 
 ## ⚙️ 自定义
 
 **计时时长**：直接在 App 主界面输入分钟数 → 点「保存」即可（默认 20 分钟，范围 1–600）。存于本地 `SharedPreferences`，无需改代码。
 
 **休息时长**：固定 20 秒，如要修改，改 `EyeCareService.java` 里的 `restLeft` 初始值（`showOverlay()` 中 `restLeft = 20`）。
-
-## 📄 许可证
-
-[MIT](LICENSE)
 
 ## ⚠️ 注意事项
 
