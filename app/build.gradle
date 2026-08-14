@@ -1,0 +1,25 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdk 34
+    namespace 'com.eyecare.timer'
+
+    defaultConfig {
+        applicationId "com.eyecare.timer"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true      // 开启混淆压缩，让 APK 更小
+            shrinkResources true
+        }
+    }
+}
+
+dependencies {
+    // 无任何第三方依赖，APK 最小
+}

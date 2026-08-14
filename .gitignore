@@ -1,0 +1,23 @@
+# 编译产物（含签名密钥 keystore.jks，绝不能上传）
+build/
+
+# 本地编译脚本（含本机路径 + 签名密码，仅本地使用，不上传）
+build.sh
+
+# 签名密钥（关键！泄露=别人能冒名签名）
+*.jks
+*.keystore
+
+# APK / 中间产物
+*.apk
+*.dex
+*.zip
+*.idsig
+
+# Gradle
+.gradle/
+local.properties
+
+# IDE
+.idea/
+*.iml
